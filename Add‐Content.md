@@ -1,5 +1,8 @@
 How to add content to the website.
 
+
+***
+
 ### add-page
 
 steps for adding a page
@@ -28,6 +31,9 @@ You should edit the page title and its content for the needs of the TASK. {% inc
 See the discussion in the navigation.yml accordion on this [page](https://github.com/frtib/frtib.gov/blob/frtib-documentation-dav/_docs/Add-Content/%7B%7Bsite.baseurl%7D%7D/docs/Notes/YAML-files) for specifics about the organization on the navigation.yml file. {% include accordion/end-steps -%}
 
 {% include docs/review-changes -%} {% include docs/run-one-pa11y -%} {% include docs/run-htmlproofer -%} {% include docs/run-pa11y -%} {% include docs/commit-changes -%} {% include docs/request-approval -%} {% include docs/merge-main -%}
+
+
+***
 
 ### add-bottom-link
 
