@@ -132,3 +132,17 @@ step for adding top navigation
 If you are adding a link to the list at the top of the pages just under the seal you are probably adding a new page. You should follow the steps outlined [there](https://github.com/frtib/frtib.gov/blob/frtib-documentation-dav/_docs/Add-Content/%7B%7Bsite.baseurl%7D%7D/docs/Add-Content/add-page).
 
 As a summary you will follow the usual steps to make a branch, make changes, get approval and merge but specifically you will need to edit the top_navigation block in _data/navigation.yml file to add the link. You can add a link for a page already on the site or a url that is offsite by doing that step and skipping the steps to add a new page.
+
+***
+### reading-room-most-recent
+steps for adding most recent in reading room
+
+{% comment -%}###############################################################{% endcomment -%} {% include accordion/start-steps title="Discussion" expanded=true -%} On the reading room landing page there is a list of the last 4 updates in the reading room section. These are quick links to the 4 most recent changes in that section of the website.
+
+When you add a new file to one of the subpages in the reading room section you should also edit the landing page to include one file from the area you just added a file while also removing the oldest in the list of four on the landing page. Of course, you only do this if the file you added is newer then the four files listed already. (You wouldn't do this is you are adding an older report or press release that was not released recently.)
+
+The four most recent files list is controlled in the front matter of the reading room landing page: _pages/reading-room/index.md
+
+The most_recent: has one line for each file to be listed and they will be listed in the order they are listed in the frontmatter. You can specify the file path and name of the file inside the _pdf/ folder but you only need to specify a unique prefix.
+
+{% include accordion/end-steps -%}
